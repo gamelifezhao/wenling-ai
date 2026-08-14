@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.vite/
+src-tauri/target/
+src-tauri/gen/
+*.log
+*.local
+.env
+.env.*
+!.env.example
+
+# Local workspace and generated application data
+*.db
+*.sqlite
+*.sqlite3
+workspace/
+data/
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
